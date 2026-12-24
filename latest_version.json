@@ -2,21 +2,21 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v1.0.16",
-      "latestVersionCode": 16,
+      "latestVersionName": "v1.0.17",
+      "latestVersionCode": 17,
       "minAPI": 24,
-      "url": "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.16/Mind-Browser-arm64-v8a.apk",
+      "url": "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.17/Mind-Browser-arm64-v8a.apk",
       "urls": [
-        "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.16/Mind-Browser-arm64-v8a.apk",
-        "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.16/Mind-Browser-armeabi-v7a.apk",
-        "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.16/Mind-Browser-x86_64.apk"
+        "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.17/Mind-Browser-arm64-v8a.apk",
+        "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.17/Mind-Browser-armeabi-v7a.apk",
+        "https://github.com/Morozovdevelopments/mind-browser-releases/releases/download/v1.0.17/Mind-Browser-x86_64.apk"
       ]
     }
   ],
   "changelog": [
     {
-      "versionCode": 16,
-      "versionName": "v1.0.16",
+      "versionCode": 17,
+      "versionName": "v1.0.17",
       "changes": "Доступна новая версия Mind Browser."
     }
   ]
